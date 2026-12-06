@@ -212,6 +212,7 @@
 - **[ActiveCampaign MCP](https://github.com/mcp-servers/mcp-activecampaign)** — Marketing automation, contact management, and campaign analytics.
 - **[Pipedrive MCP](https://github.com/pipedrive/mcp-pipedrive)** — Sales pipeline management, deal tracking, and activity logging.
 - **[Klaviyo MCP](https://github.com/klaviyo/mcp-klaviyo)** — E-commerce email and SMS marketing automation via Klaviyo.
+- **[Poptin - Email Marketing & Pop Ups](https://github.com/Poptin-LTD/Poptin-MCP)** — Draft email marketing campaigns, assess popup and form performance, and build audience segments via a hosted OAuth MCP server.
 - **[PostHog MCP](https://github.com/PostHog/mcp-server-posthog)** — Product analytics, feature flags, session recordings, and A/B tests.
 - **[Mixpanel MCP](https://github.com/mcp-servers/mcp-mixpanel)** — Event analytics, user segmentation, and funnel analysis from Mixpanel.
 
