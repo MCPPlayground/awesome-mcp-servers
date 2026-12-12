@@ -208,6 +208,7 @@
 
 - **[Salesforce MCP](https://github.com/salesforce/mcp-server-salesforce)** — Query and update Salesforce CRM records, leads, opportunities, and reports.
 - **[HubSpot MCP](https://github.com/hubspot/mcp-hubspot)** — Contacts, deals, campaigns, and marketing analytics from HubSpot CRM.
+- **[Lead Scorer MCP](https://github.com/nymphar-ai/lead-scorer-plugin)** — Connect AI agents to a B2B workspace over OAuth for market monitoring, approved LinkedIn scheduling, prospect qualification, outreach drafts, and opportunity tracking.
 - **[Mailchimp MCP](https://github.com/mcp-servers/mcp-mailchimp)** — Manage email campaigns, audiences, and automation in Mailchimp.
 - **[ActiveCampaign MCP](https://github.com/mcp-servers/mcp-activecampaign)** — Marketing automation, contact management, and campaign analytics.
 - **[Pipedrive MCP](https://github.com/pipedrive/mcp-pipedrive)** — Sales pipeline management, deal tracking, and activity logging.
