@@ -73,6 +73,7 @@
 - **[CircleCI MCP](https://github.com/CircleCI-Public/mcp-server-circleci)** — Trigger pipelines, view build status, and manage CircleCI workflows.
 - **[Datadog MCP](https://github.com/DataDog/mcp-server-datadog)** — Query metrics, logs, traces, and monitors from your Datadog account.
 - **[Grafana MCP](https://github.com/grafana/mcp-grafana)** — Interact with Grafana dashboards, panels, alerts, and data sources.
+- **[NeoMundi Measurement MCP](https://github.com/neomundi-io/neomundi-measurement-mcp)** — Submits LLM interactions to the NeoMundi measurement API and returns behavior signals with provenance.
 - **[New Relic MCP](https://github.com/newrelic/newrelic-mcp-server)** — Query application performance, errors, and infrastructure metrics.
 - **[Terraform MCP](https://github.com/hashicorp/terraform-mcp-server)** — Plan, apply, and manage Terraform infrastructure through natural language.
 - **[Git MCP](https://github.com/modelcontextprotocol/servers/tree/main/src/git)** — Direct Git repository operations including commits, diffs, branches, and history.
