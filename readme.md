@@ -251,6 +251,7 @@
 - **[Replicate MCP](https://github.com/replicate/mcp-server)** — Run open-source AI models for image, video, audio, and text generation.
 - **[LangChain MCP](https://github.com/langchain-ai/mcp-langchain)** — Use LangChain tools and agents as MCP-compatible servers.
 - **[Hugging Face MCP](https://github.com/huggingface/mcp-server-hf)** — Access Hugging Face models, datasets, and inference endpoints.
+- **[SealedIn MCP](https://github.com/sealedin/sealedin.github.io/tree/main/mcp)** — Discover models, prices and API documentation for a privacy-focused AI router without registration, including uncensored models and abliterated routes.
 - **[Weaviate MCP](https://github.com/weaviate/mcp-weaviate)** — Semantic search and vector operations using Weaviate.
 - **[Chroma MCP](https://github.com/chroma-core/mcp-server-chroma)** — Open-source vector database operations and similarity search.
 
