@@ -223,6 +223,7 @@
 
 - **[Figma MCP](https://github.com/GLips/Figma-Context-MCP)** — Read Figma file contents, extract design tokens, and inspect components.
 - **[Cloudinary MCP](https://github.com/cloudinary/mcp-server-cloudinary)** — Upload, transform, and manage media assets via Cloudinary.
+- **[MartLLM](https://martllm.com/docs/mcp)** — Generate product images and short ad videos from a URL or prompt, with a cost quote returned before each call.
 - **[YouTube MCP](https://github.com/mcp-servers/mcp-youtube)** — Search videos, retrieve transcripts, and access YouTube channel data.
 - **[Spotify MCP](https://github.com/varunneal/spotify-mcp)** — Search tracks, manage playlists, and control Spotify playback.
 - **[Unsplash MCP](https://github.com/mcp-servers/mcp-unsplash)** — Search and download high-quality stock photography from Unsplash.
