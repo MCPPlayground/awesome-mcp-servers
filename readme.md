@@ -214,6 +214,7 @@
 - **[Klaviyo MCP](https://github.com/klaviyo/mcp-klaviyo)** — E-commerce email and SMS marketing automation via Klaviyo.
 - **[PostHog MCP](https://github.com/PostHog/mcp-server-posthog)** — Product analytics, feature flags, session recordings, and A/B tests.
 - **[Mixpanel MCP](https://github.com/mcp-servers/mcp-mixpanel)** — Event analytics, user segmentation, and funnel analysis from Mixpanel.
+- **[Leadsets MCP](https://github.com/leadsets/leadsets-mcp)** — Search 250M+ people and 80M+ companies, enrich B2B records, verify work emails, and track hiring signals via remote MCP.
 
 ---
 
