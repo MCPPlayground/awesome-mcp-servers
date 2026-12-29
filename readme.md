@@ -199,6 +199,7 @@
 - **[Amazon MCP](https://github.com/mcp-servers/mcp-amazon-sp)** — Amazon Seller Partner API for inventory, orders, and product listings.
 - **[Magento MCP](https://github.com/mcp-servers/mcp-magento)** — Magento store management including catalog, orders, and CMS pages.
 - **[BigCommerce MCP](https://github.com/bigcommerce/mcp-bigcommerce)** — Product catalog, storefront, and order management via BigCommerce.
+- **[Xiaochu GPSR MCP](https://github.com/outsmall/gpsr-mcp)** — Checks EU product listings locally for missing manufacturer, EU responsible person and safety information fields.
 
 ---
 
