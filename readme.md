@@ -1,4 +1,4 @@
-# Awesome MCP Servers [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+# Awesome MCP Servers [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](#contributing) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 > A curated list of awesome **Model Context Protocol (MCP)** servers, clients, tools, frameworks, and resources.
 
@@ -168,6 +168,7 @@
 - **[Brave Search MCP](https://github.com/modelcontextprotocol/servers/tree/main/src/brave-search)** — Privacy-first web and news search powered by Brave.
 - **[Tavily MCP](https://github.com/tavily-ai/mcp-tavily)** — AI-optimized web search with real-time results and source citations.
 - **[Exa MCP](https://github.com/exa-labs/exa-mcp-server)** — Semantic web search designed for AI agents with high-quality results.
+- **[Jobs API](https://github.com/thejobsapi/mcp-server)** - Search job postings by title, city or remote status, including a daily US sample that needs no API key.
 - **[Perplexity MCP](https://github.com/ppl-ai/mcp-perplexity)** — AI-powered research and question answering with live web access.
 - **[SerpAPI MCP](https://github.com/serpapi/mcp-serpapi)** — Google, Bing, and YouTube search results via the SerpAPI platform.
 - **[Firecrawl MCP](https://github.com/mendableai/firecrawl-mcp-server)** — Scrape, crawl, and extract clean data from any website at scale.
@@ -350,7 +351,7 @@
 
 ## Contributing
 
-Contributions are welcome! Please read the [contribution guidelines](CONTRIBUTING.md) first.
+Contributions are welcome! Please read the [contribution guidelines](#how-to-add-a-server) first.
 
 ### How to Add a Server
 
